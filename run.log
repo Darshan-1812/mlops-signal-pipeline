@@ -1,0 +1,21 @@
+2024-01-15 10:30:45,123 - INFO - ============================================================
+2024-01-15 10:30:45,123 - INFO - Job started at 2024-01-15T10:30:45.123456
+2024-01-15 10:30:45,123 - INFO - ============================================================
+2024-01-15 10:30:45,125 - INFO - Loading config from config.yaml
+2024-01-15 10:30:45,126 - INFO - Config validated: seed=42, window=5, version=v1
+2024-01-15 10:30:45,126 - INFO - Random seed set to 42
+2024-01-15 10:30:45,127 - INFO - Loading dataset from data.csv
+2024-01-15 10:30:45,150 - INFO - Dataset loaded: 10000 rows
+2024-01-15 10:30:45,151 - INFO - Computing rolling mean with window=5
+2024-01-15 10:30:45,165 - INFO - Rolling mean computed
+2024-01-15 10:30:45,166 - INFO - Generating binary signals
+2024-01-15 10:30:45,170 - INFO - Signals generated: 4990 positive signals
+2024-01-15 10:30:45,170 - INFO - ============================================================
+2024-01-15 10:30:45,170 - INFO - METRICS SUMMARY
+2024-01-15 10:30:45,170 - INFO -   Rows processed: 10000
+2024-01-15 10:30:45,170 - INFO -   Signal rate: 0.4990
+2024-01-15 10:30:45,170 - INFO -   Latency: 127 ms
+2024-01-15 10:30:45,170 - INFO - ============================================================
+2024-01-15 10:30:45,171 - INFO - Metrics written to metrics.json
+2024-01-15 10:30:45,171 - INFO - Job completed successfully at 2024-01-15T10:30:45.171234
+2024-01-15 10:30:45,171 - INFO - ============================================================
